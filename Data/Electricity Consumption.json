@@ -1,1 +1,33 @@
-
+{
+  "daily_usage": [
+    {
+      "date": "January 9",
+      "electricity_usage_kwh": 10,
+      "usage_category": "Moderate"
+    },
+    {
+      "date": "January 10",
+      "electricity_usage_kwh": 18,
+      "usage_category": "High"
+    },
+    {
+      "date": "January 11",
+      "electricity_usage_kwh": 9,
+      "usage_category": "Moderate"
+    },
+    {
+      "date": "January 12",
+      "electricity_usage_kwh": 20,
+      "usage_category": "Highest"
+    },
+    {
+      "date": "January 13",
+      "electricity_usage_kwh": 8,
+      "usage_category": "Lowest"
+    }
+  ],
+  "summary": {
+    "total_consumption_kwh": 65,
+    "average_daily_consumption_kwh": 13
+  }
+}
